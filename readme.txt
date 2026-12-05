@@ -7,14 +7,14 @@ Installation Process:
 3. Under installed files click 'Browse' to open your local directory.
 4. Download the patch and copy its contents into the local directory, overwriting when prompted.
 
-This build is the first version to feature Swordster's recompiled dll and redirected hooks.  This adds several subtle improvements, and a few major ones.
-Check the included .ini file for the details and to adjust the settings presented.
+
+This build adds a couple of debug/cheat functions requested by testers- a multiplier for battle rewards and a toggle for random battles.
+Check the included .ini file for the details and to adjust the settings to your likng.
+
+This build also has a crash fix, a few dozen spelling/grammar fixes and a bunch of fixes to skill/item names and descriptions.  We are getting into the holiday season, so my time will be pretty scarce until January, this is probably the last release of 2026 for this project, work will continue in the new year!
 
 Disclaimer:
-On or abouts November 1st I found out one of the translators almost certainly submitted some LLM translations, it's somewhere
-between 6% and 11% of the total, I am still working on pinning down the exact segemnt or segments so it can be addressed properly.
-It's annoying, but to be safe I will probably have to draw it a little wide.
-=(
+On or abouts November 1st I found out one of the translators almost certainly submitted some LLM translations, I've identified the segment, it's one contiguous stretch in talk 2 running for a bit over 350 lines.  Not every line there triggers the detector, but more than a third do, and thats waaaaaay higher than any other slice of the script. =(
 
 Credits:
 

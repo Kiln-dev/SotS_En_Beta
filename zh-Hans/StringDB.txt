@@ -2378,7 +2378,7 @@
 100748 Legend says this is the very knife Xuanyuan%NHuangdi used in his kitchen; some scholars%Nthink he may have used the same implement%Nagainst Chiyou, in which case the Xuanyuan%NSword may never have existed.
 200748 XuanyuanClvr
 100749 A weapon of unknown origin whose every%Nfunction is also unknown; aside from having%Nthe shape of a blade, it is hard to imagine that%Nthis is a weapon at all.
-200749 Unicorn Fire Moon Blade
+200749 UnicornCrescent
 100750 A ritual implement used by the shamans of%Nthe Hu people during their ceremonies to%Nsubdue evil spirits and demons. This blade has%Ntwo uses: first, to suppress souls, and second,%Nto summon them.
 200750 GhostHuBlade
 100751 This blade is coated with the five poisons.%NAnyone wounded by it must subject their%Nbody to those same five poisons again within%Nseven days in order to survive.  A truly%Nvicious and merciless weapon.
@@ -2496,7 +2496,7 @@
 100807 A battle garment woven from tough, resilient%Nsilver threads. Its texture is extremely light%Nand comfortable, and it stretches with great%Nelasticity to fit any wearer's body; thus both%Nmen and women can put it on with ease.
 200807 SilverRobe
 100808 A protective garment made from golden%Nsilkworm cocoons that gleam like real gold;%Nonce put on, it offers excellent defensive%Nprotection.
-200808 GoldenCocoon Armor
+200808 GoldenCocoon
 100809 This is a treasure-armor that is exceedingly%Ndifficult to come by, worn for the most part%Nonly by ranking officials and nobles of high%Nstation; whoever dons it will find themselves%Npossessed of unexpected strength.
 200809 AzureArmor
 100810 Heathen incantations were carved into the%Nleaves of bamboo a hundred years old, and%Nthese were then woven further into a%Ntalismanic garment; an uncanny power%Nsuffuses the whole of it.
@@ -2728,7 +2728,7 @@
 100923 Between heaven and earth flow the clear and%Nturbid qi above and the qi of chaos below; only%None who can freely command both may wield%Nthe qi of the Five Elements. The Water aspect%Nis one.
 200923 [Water Arts]
 100924 Drifts upon the clouds of the sky and passes%Nthrough the enemy's very form; then in an%Ninstant a multitude of thorned clouds spread%Nout from within the body and burst forth.
-200924 LiuYunCi
+200924 DriftCloudShrine
 100925 Summons forth the crystals of the rain clouds%Nin the sky and conjures them into enormous,%Nhard boulders of ice that plummet down at%Ntremendous speed to attack the enemy.
 200925 IceStoneHail
 100926 Drives one's inner strength into the realm of%Nthe Water aspect and, by means of spiritual%Npower, unleashes an immensely powerful and%Nwondrous attacking art.
@@ -2752,7 +2752,7 @@
 100935 A spell that any Daoist of even modest%Ncultivation can perform, conjuring a fierce%Nflame out of thin air to burn the enemy.
 200935 FlameSpell
 100936 Imbues an ordinary feather with spirit fire,%Nborrowing this wondrous power to strike the%Nenemy.
-200936 HuoYuJian
+200936 FireWing
 100937 Transmutes raging fire into vaporous form%Nand blows it forward as wave upon wave of%Nsearing, blistering flame.
 200937 StarfireSky
 100938 Uses the power of fire and channels it into an%Nally on our side, igniting and drawing out their%Ninner latent potential.
@@ -2818,7 +2818,7 @@
 100968 Rides a cloud dragon to reach a location that%Nhas been visited before.
 200968 DragonChant
 100969 Summons the local earth god to help guide%Nthe party out and find the way.
-200969 ErthGodChant
+200969 EarthGodChant
 100970 Once cast, it briefly opens the Celestial Eye, by%Nwhich one can view detailed information%Nabout the enemy.
 200970 GoldenEyes
 100971 Deploys a fire-flame formation, sending out a%Nwhirlwind of flames that surrounds and%Nprotects the person.
@@ -2826,9 +2826,9 @@
 100972 Draws an air current of strange cold to shroud%Nthe entire body, in order to resist attacks of%Nheat.
 200972 IceAura
 100973 Calls forth an earth dragon to encircle the%Nentire body, forming a distinctive shield that%Nwards off water.
-200973 ErthDrgnCoil
+200973 EarthDrgnCoil
 100974 The sweet spring waters of the celestial tree%Ndrip down from the sky onto the crown of the%Nhead; at once a strange thin layer of ripples%Nappears across the whole body, shrouding it%Nentirely.
-200974 TianLuFuBi
+200974 TianlusGift
 100975 Channels the rising of the Five Elements to%Ntransform the body into a metal-element%Nform, in order to ward off wood attacks.
 200975 GldnDissolve
 100976 Uses a Five-Element substitute to take attacks%Nin one's stead, though regrettably it can only%Nendure five attacks.
@@ -2862,15 +2862,15 @@
 100990 Before a person's soul has scattered after%Ndeath, the marvelous power of the spirit%Nwithin the wind can be drawn upon to bring%Nthem back to life.
 200990 GreenWindBlm
 100991 Summons back the soul of one who is on the%Nverge of death, though once the soul has%Nreturned to the body the reborn one remains%Nquite frail.
-200991 HuanHunZhou
+200991 ReturnSoul
 100992 Gathers the natural spiritual energy from all%Neight directions and converts it into the life%Nforce that living beings need, but can only be%Nused during battle.
 200992 8WaysOrigin
 100993 Calls upon the mysterious power of the%Nundying fire- phoenix to restore the life force%Nof a creature on the brink of death.
 200993 RebornFlame
 100994 Drawing on the power of the spirit of the earth%Nand the spirits of the wind, it conjures forth a%Nwondrous swirling vortex of healing.
-200994 QingFengZhou
+200994 IslandBreeze
 100995 Cures the blind status.
-200995 BoYunJianRi
+200995 PartClouds
 100996 Cures the petrified status.
 200996 StoneRegen
 100997 Cures the sealed status.
@@ -2880,7 +2880,7 @@
 100999 Cures the regression status.
 200999 BloomFromAsh
 101000 Able to remove every status condition and%Nreturn the target to normal; this is the ultimate%Nhealing spell.
-201000 TengSheQiLin
+201000 Tengche&Qilin
 101001 Once the body has been tempered through%Ntraining, its functions can unleash tremendous%Nstrength; at this point, even without having%Npracticed any Daoist arts, one can deliver%Npowerful attacks.
 201001 [Techniques]
 101002 Channel the qi to command the sword: it%Nspirals into the earth, the blade reaching the%Nspirit's essence, sweeps into a circle, then the%Nqi drives it on to cross the river in one stroke.
@@ -2904,7 +2904,7 @@
 101011 A technique that Zhang Lie devised specifically%Nfor Yu'er's weapon: force drives the weapon,%Nwhich strikes in rapid succession like a string%Nof beads, the qi traveling through the earth%Nand then surging up into the heavens.
 201011 Tiger Ascends
 101012 A move that looks simple yet harbors%Nimmense qi- force; one wounded by it must%Nendure the agony of a powerful inner force%Nrampaging through their internal organs.
-201012 Star Chasing Moon Breaker
+201012 StarChase MoonBreak
 101013 The weapon is fitted with a specially made%Nchain handle and sweeps over the enemy in%Nspiraling arcs; seen from afar, it looks just like%Na grey dragon roaming through heaven and%Nearth.
 201013 Azure Dragon
 101014 Using superlative footwork combined with%Noverwhelming techniques, the enemy is%Nstruck from many directions in a single%Ninstant.
